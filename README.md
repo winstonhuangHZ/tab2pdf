@@ -61,14 +61,3 @@ with the style, spacing, chord name and percussion work this app exposes. It is
 checked in so the app builds without a Java toolchain.
 
 TuxGuitar is LGPL, and so is this jar.
-
-
-## Support my work
-
-If you find this project useful, you can support my work with Bitcoin.
-
-![Bitcoin donation QR code](assets/bitcoin-support.png)
-
-Bitcoin address: `bc1qefmn3yq5gyyjq38yxhln34adcv46wmsx4ervvs`
-
-[Donate with a Bitcoin wallet](bitcoin:bc1qefmn3yq5gyyjq38yxhln34adcv46wmsx4ervvs)
